@@ -3,104 +3,96 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Purwa Vyas - Personal Portfolio</title>
+    <title>Purwa Vyas | Portfolio</title>
+    <!-- Google Font: Poppins -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- 1. Header & Navigation Menu -->
-    <header>
-        <h1>Purwa Vyas</h1>
-        <p>BCA 1st Year Student | SRGPGPI College, Indore</p>
-        <nav>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#certifications">Certifications</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+    <header class="navbar">
+        <div class="container nav-content">
+            <h1 class="logo">Purwa<span>.</span></h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <!-- 2. About Section -->
-        <section id="about">
-            <h2>About Me</h2>
-            <img src="purwa-profile.jpg" alt="Profile photo of Purwa Vyas">
-            <p>Hello! I am Purwa Vyas, a 1st-year BCA student at SRGPGPI College, Indore. I am building a strong foundation in web development (HTML, CSS, basic JavaScript) and data analytics.</p>
-        </section>
+    <section class="hero">
+        <div class="container">
+            <h2>Hi, I'm <span>Purwa Vyas</span></h2>
+            <p>1st Year BCA Student at SRGPGPI College, Indore | Aspiring Web Developer & Data Enthusiast</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
 
-        <!-- 3. Skills List -->
-        <section id="skills">
-            <h2>My Skills</h2>
-            <ul>
-                <li>HTML5 &amp; Semantic Web Structure</li>
-                <li>CSS3 Styling &amp; Layouts</li>
-                <li>Basic JavaScript</li>
-                <li>AI-Powered Microsoft Excel</li>
-                <li>Power BI Data Visualization</li>
-            </ul>
-        </section>
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <p class="about-text">
+                I am a passionate 1st-year Bachelor of Computer Applications (BCA) student with a growing interest in web development, UI/UX design, and data analytics. I enjoy turning ideas into clean, functional websites and visual reports.
+            </p>
+        </div>
+    </section>
 
-        <!-- 4. Projects Section with 3 Cards -->
-        <section id="projects">
-            <h2>My Projects</h2>
+    <section id="skills" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Skills & Certifications</h2>
+            <div class="skills-list">
+                <span class="skill-badge">HTML5</span>
+                <span class="skill-badge">CSS3</span>
+                <span class="skill-badge">Basic JavaScript</span>
+                <span class="skill-badge">AI-Powered Excel</span>
+                <span class="skill-badge">Power BI</span>
+                <span class="skill-badge">2x Skill Course Certified</span>
+            </div>
+        </div>
+    </section>
 
-            <article>
-                <h3>Project 1: Personal Portfolio Website</h3>
-                <img src="portfolio-preview.jpg" alt="Screenshot preview of Purwa Vyas personal portfolio page">
-                <p>A multi-section semantic HTML portfolio showcasing my education, skills, and certifications.</p>
-            </article>
-
-            <article>
-                <h3>Project 2: Interactive Student Task Tracker</h3>
-                <img src="task-tracker.jpg" alt="Screenshot preview of the Student Task Tracker web app">
-                <p>A clean web interface built with HTML, CSS, and basic JavaScript to organize daily study tasks.</p>
-            </article>
-
-            <article>
-                <h3>Project 3: Sales &amp; Performance Analytics Dashboard</h3>
-                <img src="powerbi-dashboard.jpg" alt="Screenshot preview of the Power BI and Excel analytics dashboard">
-                <p>Data cleaning and visual reporting project applying AI-Powered Excel and Power BI techniques.</p>
-            </article>
-        </section>
-
-        <!-- 5. Certifications Section -->
-        <section id="certifications">
-            <h2>Certifications</h2>
-            <ul>
-                <li>AI-Powered Excel Micro Course — Skill Course (Certificate ID: SC-6A65B40443, Jan 2026)</li>
-                <li>Power BI Micro Course — Skill Course (Certificate ID: SC-5E57F47637, Jan 2026)</li>
-            </ul>
-        </section>
-
-        <!-- 6. Contact Form -->
-        <section id="contact">
-            <h2>Contact Me</h2>
-            <form action="#" method="post">
-                <div>
-                    <label for="name">Name:</label><br>
-                    <input type="text" id="name" name="name" required>
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Personal HTML Portfolio</h3>
+                    <p>A semantic, accessible single-page personal portfolio built from scratch using clean HTML5 structure.</p>
+                    <a href="#" class="btn-outline">View Project</a>
                 </div>
-                <br>
-                <div>
-                    <label for="email">Email:</label><br>
-                    <input type="email" id="email" name="email" required>
-                </div>
-                <br>
-                <div>
-                    <label for="message">Message:</label><br>
-                    <textarea id="message" name="message" rows="4" required></textarea>
-                </div>
-                <br>
-                <button type="submit">Send Message</button>
-            </form>
-        </section>
-    </main>
 
-    <!-- 7. Footer -->
-    <footer>
-        <p>&copy; 2026 Purwa Vyas | BCA 1st Year, SRGPGPI College Indore.</p>
+                <div class="project-card">
+                    <h3>Sales Analytics Dashboard</h3>
+                    <p>An interactive data visualization dashboard built using Power BI and AI-Powered Excel formulas.</p>
+                    <a href="#" class="btn-outline">View Project</a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Responsive CSS Portfolio</h3>
+                    <p>Enhanced portfolio styled with modern CSS Grid, custom color palettes, Google Fonts, and mobile media queries.</p>
+                    <a href="#" class="btn-outline">View Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Indore, Madhya Pradesh, India</p>
+            <div class="social-links">
+                <a href="https://github.com" target="_blank">GitHub</a>
+                <a href="mailto:purwa@example.com">Email Me</a>
+            </div>
+            <p class="copyright">&copy; 2026 Purwa Vyas. All rights reserved.</p>
+        </div>
     </footer>
 
 </body>
